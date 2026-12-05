@@ -1,0 +1,49 @@
+# Simple Man Lawn Care LLC
+
+> Veteran owned and operated lawn care company in Fruit Cove, Florida (32259, St. Johns County). Owner: Doug Delegal. Services: lawn mowing, edging and string trimming.
+
+## Business facts
+- Name: Simple Man Lawn Care LLC
+- Owner: Doug Delegal
+- Veteran owned and operated
+- Based in: Fruit Cove, FL 32259 (St. Johns County)
+- Phone: (904) 477-5562
+- Email: simplemanlawncarellc@gmail.com
+- Facebook: https://www.facebook.com/p/Simple-Man-Lawn-Care-LLC-61583579342860/
+- Hours: not published; call or email to schedule
+- Prices: not published; quotes by phone or email
+- Equipment: Toro mowing equipment, Stihl string trimmers, Big Tex trailer
+
+## Services
+- [Lawn mowing](https://rgwebd.github.io/simplemanlawncare/services/lawn-mowing.html): An even, clean cut across the lawn, cut with Toro mowing equipment.
+- [Edging & trimming](https://rgwebd.github.io/simplemanlawncare/services/edging-trimming.html): Crisp edges along drives and walks, and string trimming where the mower can’t reach.
+
+## Customer review
+- Jorge Pagan Jr. (Facebook): "Where do I start?? Professional, easy and simple to describe Simple Man Lawn Care!  Grass was cut perfect, edges and more."
+
+## Pages
+- [Simple Man Lawn Care | Veteran-Owned Lawn Mowing in Fruit Cove, FL 32259](https://rgwebd.github.io/simplemanlawncare/): Veteran owned and operated lawn care in Fruit Cove, FL 32259: lawn mowing, edging and string trimming from owner Doug Delegal. Call (904) 477-5562 for a quote.
+- [Lawn Care Services in Fruit Cove, FL | Simple Man Lawn Care](https://rgwebd.github.io/simplemanlawncare/services.html): Lawn mowing, edging and string trimming in Fruit Cove and the 32259 ZIP from veteran-owned Simple Man Lawn Care. Call (904) 477-5562.
+- [Lawn mowing in Fruit Cove, FL 32259 | Simple Man Lawn Care](https://rgwebd.github.io/simplemanlawncare/services/lawn-mowing.html): Lawn mowing in Fruit Cove and the 32259 ZIP from veteran-owned Simple Man Lawn Care. An even, clean cut across the lawn, cut with Toro mowing equipment. Call (904) 477-5562.
+- [Edging & trimming in Fruit Cove, FL 32259 | Simple Man Lawn Care](https://rgwebd.github.io/simplemanlawncare/services/edging-trimming.html): Edging & trimming in Fruit Cove and the 32259 ZIP from veteran-owned Simple Man Lawn Care. Crisp edges along drives and walks, and string trimming where the mower can’t reach. Call (904) 477-5562.
+- [About Doug Delegal | Veteran-Owned Simple Man Lawn Care](https://rgwebd.github.io/simplemanlawncare/about.html): Simple Man Lawn Care LLC is veteran owned and operated by Doug Delegal in Fruit Cove, FL 32259. Lawn mowing, edging and trimming. Call (904) 477-5562.
+- [Lawn Care Service Area: Fruit Cove & 32259 | Simple Man Lawn Care](https://rgwebd.github.io/simplemanlawncare/service-area.html): Simple Man Lawn Care serves Fruit Cove and the 32259 ZIP in St. Johns County, Florida: lawn mowing, edging and trimming. Call (904) 477-5562.
+- [Reviews | Simple Man Lawn Care, Fruit Cove FL](https://rgwebd.github.io/simplemanlawncare/reviews.html): “Professional, easy and simple… Grass was cut perfect, edges and more.” Read what customers say about Simple Man Lawn Care in Fruit Cove, FL.
+- [FAQ | Simple Man Lawn Care, Fruit Cove FL 32259](https://rgwebd.github.io/simplemanlawncare/faq.html): Answers about Simple Man Lawn Care: services, service area, pricing, equipment and how to get a yard quote in Fruit Cove, FL 32259.
+- [Contact & Yard Quote | Simple Man Lawn Care, Fruit Cove FL](https://rgwebd.github.io/simplemanlawncare/contact.html): Request a lawn care quote from Simple Man Lawn Care in Fruit Cove, FL 32259. Call (904) 477-5562 or email simplemanlawncarellc@gmail.com.
+
+## FAQ
+- Q: What does Simple Man Lawn Care do?
+  A: Lawn mowing, edging and string trimming for homes in and around Fruit Cove, Florida (ZIP 32259).
+- Q: Who owns Simple Man Lawn Care?
+  A: Simple Man Lawn Care LLC is veteran owned and operated. The owner is Doug Delegal, and the number on the trailer, (904) 477-5562, is his.
+- Q: Where do you work?
+  A: Simple Man Lawn Care is based in Fruit Cove in St. Johns County and works to keep the 32259 ZIP looking sharp. If you’re close by but outside 32259, call and ask.
+- Q: How much does lawn care cost?
+  A: Every yard is different, so there’s no one-size price list. Call (904) 477-5562 or send a yard quote request with your address and what you need, and Doug can give you a price.
+- Q: How do I get a quote?
+  A: Call (904) 477-5562, email simplemanlawncarellc@gmail.com, or use the yard quote form on the Contact page. It writes the email for you.
+- Q: What equipment do you use?
+  A: The trailer carries Toro mowing equipment and Stihl string trimmers.
+- Q: Is Simple Man Lawn Care on Facebook?
+  A: Yes. Search for Simple Man Lawn Care LLC on Facebook, or use the link at the bottom of this page.
