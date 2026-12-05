@@ -309,7 +309,7 @@ p{margin:0 0 1em}
 @media (max-width:640px){body{font-size:16px}.wrap{padding:0 18px}.teasers,.foot .grid,.fgrid{grid-template-columns:1fr}.hdr .wrap{height:72px}.brand img{width:78px}
 .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:58;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(11,12,8,.92);backdrop-filter:blur(10px);border-top:1px solid rgba(200,220,154,.18)}
 .mbar .btn{justify-content:center;padding:14px 10px;font-size:17px}
-.pill{bottom:84px;left:10px}.foot{padding-bottom:150px}.ctas .btn{flex:1 1 100%;justify-content:center}.hero h1{font-size:clamp(40px,11.5vw,56px)}
+.pill{top:80px;bottom:auto;left:10px;padding:6px 6px 6px 10px;font-size:10px;letter-spacing:1.2px}.foot{padding-bottom:150px}.ctas .btn{flex:1 1 100%;justify-content:center}.hero h1{font-size:clamp(40px,11.5vw,56px)}
 .ysign .stake.l{left:18%}.ysign .stake.r{right:18%}.tl{padding-left:58px}.tl .rail{left:16px;width:14px}.tl .step::before{left:-56px;width:40px;height:40px}.odo{gap:4px;padding:8px}
 .intro .isun{width:220px;height:220px;margin-left:-110px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
