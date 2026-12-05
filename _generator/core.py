@@ -72,7 +72,7 @@ def org(extra=None):
        "url":BASE,"telephone":"+1-904-477-5562","email":EMAIL,"logo":BASE+"assets/logo-512.png","image":[BASE+"assets/img/trailer-1600.webp",BASE+"assets/og-image.jpg"],
        "address":{"@type":"PostalAddress","addressLocality":CITY,"addressRegion":REGION,"postalCode":ZIP,"addressCountry":"US"},
        "areaServed":[{"@type":"Place","name":"Fruit Cove, FL"},{"@type":"Place","name":"ZIP code 32259, Florida"},{"@type":"AdministrativeArea","name":"St. Johns County, Florida"}],
-       "founder":{"@type":"Person","name":OWNER},"sameAs":[FB,"https://simplemanlawncare.com"],
+       "founder":{"@type":"Person","name":OWNER},"sameAs":[FB],
        "knowsAbout":["Lawn mowing","Lawn edging","String trimming"],
        "makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":s['name'],"url":BASE+f"services/{s['slug']}.html"}} for s in SERVICES],
        "review":[{"@type":"Review","author":{"@type":"Person","name":REVIEW['n']},"reviewBody":REVIEW['t'],"publisher":{"@type":"Organization","name":"Facebook"}}]}
